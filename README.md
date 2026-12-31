@@ -1,5 +1,7 @@
 # SaveFast monorepo
 
+**Live demo:** [savefast.shahinlab.cv](https://savefast.shahinlab.cv)
+
 Each SaveFast tool lives in its own app under `apps/` and deploys to its own subdomain.
 
 | App | Domain | Notes |
