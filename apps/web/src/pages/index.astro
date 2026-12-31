@@ -1,0 +1,117 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import InputBox from '../components/InputBox.astro';
+import ThumbCard from '../components/ThumbCard.astro';
+import FAQ from '../components/FAQ.astro';
+import site from '../config/site.json';
+import tool from '../config/tool.json';
+
+const pageUrl = new URL('/', site.siteUrl).href;
+
+const webApp = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: `${site.brand} ${tool.name}`,
+  alternateName: tool.name,
+  url: pageUrl,
+  description: tool.meta.description,
+  applicationCategory: 'MultimediaApplication',
+  operatingSystem: 'Any',
+  browserRequirements: 'Requires JavaScript and a modern web browser.',
+  isAccessibleForFree: true,
+  inLanguage: site.lang,
+  image: new URL(site.ogImage, site.siteUrl).href,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  featureList: tool.sizes.map((s) => `${s.label} (${s.width}×${s.height})`),
+  publisher: { '@type': 'Organization', name: site.brand, url: `https://${site.rootDomain}` },
+};
+
+const faqPage = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: tool.faq.items.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
+  })),
+};
+---
+
+<BaseLayout title={tool.meta.title} description={tool.meta.description} path="/" jsonLd={[webApp, faqPage]}>
+  <link slot="head" rel="preconnect" href="https://img.youtube.com" />
+
+  <section class="hero" aria-labelledby="page-title">
+    <div class="container hero__inner">
+      <h1 id="page-title">{tool.hero.h1}</h1>
+      <p class="hero__intro">{tool.hero.intro}</p>
+      <InputBox />
+    </div>
+  </section>
+
+  <section class="results" id="results" aria-labelledby="results-heading" hidden>
+    <div class="container">
+      <div class="results__head">
+        <h2 id="results-heading">{tool.ui.resultsHeading}</h2>
+        <p class="results__meta">
+          {tool.ui.resultsVideoLabel}: <code id="results-id"></code> ·
+          <a id="results-watch" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </p>
+      </div>
+      <p class="results__status" id="results-status" role="status" aria-live="polite"></p>
+      <ul class="thumbs">
+        {tool.sizes.map((s) => (
+          <ThumbCard
+            size={s.key}
+            label={s.label}
+            width={s.width}
+            height={s.height}
+            ratio={s.ratio}
+            note={s.note}
+            downloadText={tool.ui.download}
+            openText={tool.ui.openTab}
+          />
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="how-to" aria-labelledby="how-to-heading">
+    <div class="container">
+      <h2 id="how-to-heading">{tool.howTo.heading}</h2>
+      <ol class="steps">
+        {tool.howTo.steps.map((step) => (
+          <li class="step">
+            <h3>{step.title}</h3>
+            <p>{step.text}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="sizes" aria-labelledby="sizes-heading">
+    <div class="container">
+      <h2 id="sizes-heading">{tool.sizesSection.heading}</h2>
+      <p class="section__intro">{tool.sizesSection.intro}</p>
+      <ul class="sizes">
+        {tool.sizes.map((s) => (
+          <li class="size">
+            <div class="size__head">
+              <h3>{s.label}</h3>
+              <span class="size__dims">{s.width} × {s.height} · {s.ratio}</span>
+            </div>
+            <p>{s.explain}</p>
+            <code class="size__key">{s.key}.jpg</code>
+          </li>
+        ))}
+      </ul>
+      <p class="tip">{tool.sizesSection.tip}</p>
+    </div>
+  </section>
+
+  <FAQ heading={tool.faq.heading} items={tool.faq.items} />
+</BaseLayout>
+
+<script>
+  import '../scripts/thumbnail-tool.js';
+</script>

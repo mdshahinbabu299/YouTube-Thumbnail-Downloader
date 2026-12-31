@@ -1,0 +1,37 @@
+---
+import site from '../config/site.json';
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__brand">
+      <p class="site-footer__name">{site.brand}</p>
+      <p class="site-footer__disclaimer">{site.footer.disclaimer}</p>
+    </div>
+
+    <nav class="site-footer__col" aria-label="Legal">
+      <ul>
+        {site.footer.links.map((link) => (
+          <li>
+            <a href={link.href}>{link.label}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <nav class="site-footer__col" aria-label={site.footer.toolsHeading}>
+      <p class="site-footer__heading">{site.footer.toolsHeading}</p>
+      <ul>
+        {site.footer.tools.map((tool) => (
+          <li>
+            <a href={tool.href}>{tool.label}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  </div>
+  <div class="container">
+    <p class="site-footer__copy">© {year} {site.brand} · {site.rootDomain}</p>
+  </div>
+</footer>

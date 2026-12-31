@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import site from '../config/site.json';
+import tool from '../config/tool.json';
+---
+
+<BaseLayout
+  title={`Page Not Found | ${site.brand}`}
+  description={`This page doesn't exist. Go back to the ${site.brand} ${tool.name} to save any YouTube thumbnail in HD.`}
+  path="/404"
+  noindex
+>
+  <div class="container notfound">
+    <p class="notfound__code">Error 404</p>
+    <div class="prose">
+      <h1>Page not found</h1>
+    </div>
+    <p>The page you're looking for doesn't exist or has moved. The thumbnail downloader is one tap away.</p>
+    <a class="btn btn--primary btn--lg" href="/">Go to the {tool.shortName}</a>
+  </div>
+</BaseLayout>

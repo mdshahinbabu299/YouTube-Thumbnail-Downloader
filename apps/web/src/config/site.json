@@ -1,0 +1,34 @@
+{
+  "brand": "savefast.shahinlab.cv",
+  "rootDomain": "shahinlab.cv",
+  "siteUrl": "https://savefast.shahinlab.cv",
+  "lang": "en",
+  "locale": "en_US",
+  "themeColor": {
+    "light": "#f7f8fb",
+    "dark": "#0b0d12"
+  },
+  "ogImage": "/og.png",
+  "ogImageAlt": "savefast.shahinlab.cv YouTube Thumbnail Downloader",
+  "twitterSite": "",
+  "contactEmail": "hello@shahinlab.cv",
+  "dmcaEmail": "dmca@shahinlab.cv",
+  "legalUpdated": "October 20, 2026",
+  "legalUpdatedIso": "2026-10-20",
+  "nav": [
+    { "label": "How it works", "href": "/#how-to" },
+    { "label": "FAQ", "href": "/#faq" }
+  ],
+  "footer": {
+    "links": [
+      { "label": "Terms", "href": "/terms" },
+      { "label": "Privacy", "href": "/privacy" },
+      { "label": "DMCA & Contact", "href": "/dmca" }
+    ],
+    "toolsHeading": "Tools",
+    "tools": [
+      { "label": "YouTube Thumbnail Downloader", "href": "https://savefast.shahinlab.cv/" }
+    ],
+    "disclaimer": "Thumbnails belong to their respective creators. Get permission before reusing them. savefast.shahinlab.cv is not affiliated with YouTube."
+  }
+}

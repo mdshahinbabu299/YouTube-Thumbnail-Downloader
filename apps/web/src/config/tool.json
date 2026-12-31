@@ -1,0 +1,134 @@
+{
+  "id": "thumbnail",
+  "name": "YouTube Thumbnail Downloader",
+  "shortName": "Thumbnail Downloader",
+  "meta": {
+    "title": "YouTube Thumbnail Downloader – Free HD | SaveFast",
+    "description": "Download any YouTube thumbnail in HD (1280×720), SD, HQ or MQ. Paste a video or Shorts link and save the JPG in one tap. Free, no sign-up, no ads."
+  },
+  "hero": {
+    "h1": "YouTube Thumbnail Downloader",
+    "intro": "Paste a YouTube link to see every thumbnail size the video has, from full HD down to small previews. Tap Download to save the image to your phone or computer. Free, no sign-up, nothing to install."
+  },
+  "ui": {
+    "label": "YouTube link or video ID",
+    "placeholder": "https://youtu.be/…",
+    "hint": "Works with watch, youtu.be, Shorts, embed and live links, or an 11-character video ID.",
+    "submit": "Get thumbnails",
+    "paste": "Paste",
+    "trust": ["100% free", "No sign-up", "No ads or pop-ups", "Nothing to install"],
+    "resultsHeading": "Your thumbnails",
+    "resultsVideoLabel": "Video ID",
+    "download": "Download",
+    "openTab": "Open in new tab",
+    "errors": {
+      "empty": "Paste a YouTube link or video ID first.",
+      "invalid": "That doesn't look like a YouTube link. Try a link like youtube.com/watch?v=… or youtu.be/…, or an 11-character video ID.",
+      "notFound": "We couldn't find thumbnails for this video. Check the link. The video may be private, deleted, or the ID may be mistyped.",
+      "clipboardEmpty": "Your clipboard is empty. Copy a YouTube link first, then tap Paste.",
+      "clipboardDenied": "We couldn't read your clipboard. Long-press the box and choose Paste instead."
+    },
+    "status": {
+      "loading": "Loading thumbnails…",
+      "foundOne": "Found 1 thumbnail size for this video.",
+      "foundMany": "Found {n} thumbnail sizes for this video."
+    }
+  },
+  "sizes": [
+    {
+      "key": "maxresdefault",
+      "label": "Max resolution",
+      "width": 1280,
+      "height": 720,
+      "ratio": "16:9",
+      "note": "Full HD quality. Best for printing, slides and editing.",
+      "explain": "The largest and sharpest version, in widescreen 16:9 with no black bars. YouTube only creates it for videos uploaded in HD (720p or higher), so older or low-resolution videos don't have it."
+    },
+    {
+      "key": "sddefault",
+      "label": "Standard definition",
+      "width": 640,
+      "height": 480,
+      "ratio": "4:3",
+      "note": "Good quality. Widescreen videos show black bars top and bottom.",
+      "explain": "A 4:3 image. For normal widescreen videos the picture sits between black bars at the top and bottom. Available for most videos, but not all."
+    },
+    {
+      "key": "hqdefault",
+      "label": "High quality",
+      "width": 480,
+      "height": 360,
+      "ratio": "4:3",
+      "note": "Available for every public video. Black bars on widescreen videos.",
+      "explain": "The version that exists for every public video, also 4:3 with black bars on widescreen content. A reliable fallback when the larger sizes are missing."
+    },
+    {
+      "key": "mqdefault",
+      "label": "Medium quality",
+      "width": 320,
+      "height": 180,
+      "ratio": "16:9",
+      "note": "Small 16:9 preview with no black bars. Light and fast.",
+      "explain": "A small widescreen image without black bars. Handy for compact previews, lists, and placeholders where file size matters more than detail."
+    }
+  ],
+  "howTo": {
+    "heading": "How to download a YouTube thumbnail",
+    "steps": [
+      {
+        "title": "Copy the video link",
+        "text": "In the YouTube app, tap Share under the video, then Copy link. On a computer, copy the address from your browser's address bar. Shorts links work too."
+      },
+      {
+        "title": "Paste it into the box",
+        "text": "Tap Paste, or long-press the box and choose Paste, then tap Get thumbnails. You can also type the 11-character video ID on its own."
+      },
+      {
+        "title": "Download the size you need",
+        "text": "Every available size appears with a preview. Tap Download on the one you want and the JPG is saved to your device, usually in your Downloads folder."
+      }
+    ]
+  },
+  "sizesSection": {
+    "heading": "Thumbnail sizes explained",
+    "intro": "YouTube stores several copies of each thumbnail at fixed sizes. Here is what each one is and when to use it.",
+    "tip": "If the creator uploaded a custom thumbnail, the max resolution version is that exact image scaled to 1280×720. If not, every size is a frame YouTube picked from the video."
+  },
+  "faq": {
+    "heading": "Frequently asked questions",
+    "items": [
+      {
+        "q": "Is SaveFast free to use?",
+        "a": "Yes. There is no account, no download limit, no watermark and no paid version. The tool has no ads and never asks you to install an app or browser extension."
+      },
+      {
+        "q": "Does it work for YouTube Shorts?",
+        "a": "Yes. Paste a youtube.com/shorts/… link and you'll get the same sizes as a regular video. YouTube stores Shorts thumbnails in its standard landscape sizes, so the vertical picture usually appears with bars on the sides."
+      },
+      {
+        "q": "Why is the max resolution (1280×720) thumbnail missing?",
+        "a": "YouTube only generates the 1280×720 version for videos uploaded in HD. Older videos, low-resolution uploads and videos that are still processing don't have one. Instead of showing YouTube's small gray placeholder, we hide that option. Use Standard definition or High quality instead."
+      },
+      {
+        "q": "Is it legal to download and use YouTube thumbnails?",
+        "a": "Saving a thumbnail for personal reference is generally fine, but the image is owned by the person who made it. Reusing it in your own video, website, or product usually needs the creator's permission unless it is your own thumbnail or your use clearly falls under fair use. This is general information, not legal advice."
+      },
+      {
+        "q": "Where is the image saved on my phone?",
+        "a": "On Android, it goes to your Downloads folder and shows up in the Files app and most gallery apps. On iPhone, Safari saves it to the Downloads folder in the Files app. To put it in Photos, tap Open in new tab, then long-press the image and choose Save to Photos."
+      },
+      {
+        "q": "Can I get thumbnails from private or deleted videos?",
+        "a": "No. YouTube removes public thumbnails when a video is made private or deleted, so there is nothing to download. Unlisted videos still work if you have the link."
+      },
+      {
+        "q": "Is this site safe?",
+        "a": "Each thumbnail has exactly one Download button. There are no pop-ups, redirects, or hidden downloads, and nothing to install. Previews load straight from YouTube's own image server, and the file you save is a plain JPG image."
+      },
+      {
+        "q": "Do you keep a record of what I download?",
+        "a": "No. We don't use accounts, cookies, or analytics, and we don't store the links you paste. The link is read in your browser, and downloads are passed through from YouTube without being saved. See our Privacy Policy for details."
+      }
+    ]
+  }
+}

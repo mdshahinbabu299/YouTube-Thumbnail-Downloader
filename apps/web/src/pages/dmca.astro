@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import site from '../config/site.json';
+---
+
+<BaseLayout
+  title={`DMCA & Contact | ${site.brand}`}
+  description={`How to contact ${site.brand} and how rights holders can report a thumbnail or request that a video be blocked from our downloader.`}
+  path="/dmca"
+>
+  <div class="page">
+    <article class="container container--narrow prose">
+      <h1>DMCA &amp; Contact</h1>
+      <p class="updated">Last updated: <time datetime={site.legalUpdatedIso}>{site.legalUpdated}</time></p>
+
+      <h2>General contact</h2>
+      <p>
+        For questions, bug reports, or feedback, email <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>. We
+        usually reply within a few business days.
+      </p>
+
+      <h2>How content reaches this site</h2>
+      <p>
+        {site.brand} does not upload, host, or store videos or thumbnails. Every image comes from YouTube's public image
+        server at the moment someone requests it. If a thumbnail is removed from YouTube, it also stops working here.
+        The fastest way to remove an infringing video and its thumbnail everywhere is to report it to YouTube through its
+        <a href="https://support.google.com/youtube/answer/2807622" rel="noopener noreferrer">copyright complaint process</a>.
+      </p>
+
+      <h2>Reporting infringement to us</h2>
+      <p>
+        If you own the rights to a thumbnail and want it blocked from our download tool, send a notice to
+        <a href={`mailto:${site.dmcaEmail}`}>{site.dmcaEmail}</a> that includes:
+      </p>
+      <ol>
+        <li>Your name, address, phone number, and email address.</li>
+        <li>A description of the copyrighted work you believe is being infringed.</li>
+        <li>The YouTube link or video ID of each thumbnail you want blocked.</li>
+        <li>A statement that you have a good-faith belief the use is not authorized by the copyright owner, its agent, or the law.</li>
+        <li>A statement that the information in your notice is accurate and, under penalty of perjury, that you are the owner or authorized to act on the owner's behalf.</li>
+        <li>Your physical or electronic signature.</li>
+      </ol>
+      <p>
+        When we receive a complete notice, we block the listed video IDs from our download endpoint, normally within five
+        business days, and reply to confirm.
+      </p>
+
+      <h2>Counter-notice</h2>
+      <p>
+        If you believe a video was blocked by mistake and you have the right to its thumbnail, email
+        <a href={`mailto:${site.dmcaEmail}`}>{site.dmcaEmail}</a> with your contact details, the blocked video IDs, a
+        statement under penalty of perjury that you believe the block was a mistake, and your signature.
+      </p>
+
+      <h2>Misuse</h2>
+      <p>
+        Sending a knowingly false notice can make you liable for damages. Please make sure you own the rights before
+        filing.
+      </p>
+    </article>
+  </div>
+</BaseLayout>

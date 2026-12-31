@@ -1,0 +1,25 @@
+---
+import site from '../config/site.json';
+---
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="/" aria-label={`${site.brand} home`}>
+      <svg class="brand__mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true" focusable="false">
+        <rect width="64" height="64" rx="14" fill="currentColor"></rect>
+        <path d="M32 14v22m0 0-9-9m9 9 9-9" fill="none" stroke="var(--accent-contrast)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M19 47h26" stroke="var(--accent-contrast)" stroke-width="6" stroke-linecap="round"></path>
+      </svg>
+      <span class="brand__name">{site.brand}</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        {site.nav.map((item) => (
+          <li>
+            <a href={item.href}>{item.label}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,84 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import site from '../config/site.json';
+---
+
+<BaseLayout
+  title={`Privacy Policy | ${site.brand}`}
+  description={`${site.brand} has no accounts, cookies, or analytics. Learn exactly what happens to your data when you download a YouTube thumbnail.`}
+  path="/privacy"
+>
+  <div class="page">
+    <article class="container container--narrow prose">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: <time datetime={site.legalUpdatedIso}>{site.legalUpdated}</time></p>
+
+      <p>
+        Short version: we don't ask who you are, we don't set cookies, we don't run analytics or ads, and we don't keep a
+        list of the videos you look up. Here are the details.
+      </p>
+
+      <h2>What we don't collect</h2>
+      <ul>
+        <li>No accounts, names, or email addresses (unless you email us yourself).</li>
+        <li>No cookies, local storage tracking, fingerprinting, or advertising IDs.</li>
+        <li>No analytics or third-party tracking scripts.</li>
+      </ul>
+
+      <h2>The link you paste</h2>
+      <p>
+        The YouTube link you paste is read by JavaScript in your own browser to find the video ID. It is not sent to us
+        as part of looking up thumbnails. After a lookup, the video ID is added to the page address (for example
+        <code>?url=VIDEO_ID</code>) so you can bookmark or share the result. That address stays in your browser history
+        like any other page.
+      </p>
+
+      <h2>Clipboard</h2>
+      <p>
+        The Paste button reads your clipboard only when you tap it, and only to place the text into the input box. Your
+        browser may ask for permission first. The clipboard text never leaves your device unless it is a YouTube link that
+        you then look up.
+      </p>
+
+      <h2>Thumbnail previews (YouTube)</h2>
+      <p>
+        Previews and the "Open in new tab" links load images directly from <code>img.youtube.com</code>, which is
+        operated by Google. When that happens, Google receives your IP address and standard browser information, as with
+        any image you load from its servers. We send these requests with no referrer. Google's handling of that data is
+        covered by the <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>.
+      </p>
+
+      <h2>Downloads</h2>
+      <p>
+        When you tap Download, your browser asks our server for that one image (video ID and size). Our server fetches it
+        from YouTube and passes it to you as a file. We don't store the image and we don't keep our own log of which
+        videos were requested.
+      </p>
+
+      <h2>Hosting and security logs</h2>
+      <p>
+        The site is hosted on Cloudflare Pages. Like any web host, Cloudflare processes your IP address and request
+        details to deliver the site and protect it from abuse, and may keep short-lived logs for that purpose. See the
+        <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener noreferrer">Cloudflare Privacy Policy</a>.
+      </p>
+
+      <h2>Children</h2>
+      <p>The Service is not directed at children under 13, and we do not knowingly collect information from anyone.</p>
+
+      <h2>Your rights</h2>
+      <p>
+        Because we don't hold personal data about you, there is usually nothing for us to access, correct, or delete. If
+        you've emailed us and want that correspondence deleted, ask and we'll do it.
+      </p>
+
+      <h2>Changes</h2>
+      <p>
+        If we change how the Service handles data (for example, adding privacy-friendly analytics), we'll update this page
+        and the date above before the change takes effect.
+      </p>
+
+      <h2>Contact</h2>
+      <p>Privacy questions: <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.</p>
+    </article>
+  </div>
+</BaseLayout>
